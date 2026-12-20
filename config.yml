@@ -1,0 +1,72 @@
+# ExcerPets - 4 custom pets (HEAD ONLY, NO ARMOR, NO BODY)
+# Commands:
+#   /pet                      -> opens your Pets GUI menu
+#   /pet give <player> <pet>  -> give a pet item to a player (OP only)
+#
+# Players CANNOT get pets for free.
+# When a player right-clicks/places a pet head they received from /pet give,
+# it is permanently locked into their /pet GUI and cannot be taken back out.
+
+gui:
+  title: "&8&lPets Menu"
+  size: 27
+  filler-material: GRAY_STAINED_GLASS_PANE
+  equip-slot: 4
+  empty-equip-item:
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    name: "&7No Pet Equipped"
+    lore:
+      - "&8Click an unlocked pet below to equip it."
+  dismiss-button:
+    slot: 22
+    material: BARRIER
+    name: "&c&lDismiss Pet"
+    lore:
+      - "&7Click to stop your active pet from following."
+
+pets:
+  excer:
+    name: "&b&lEXCER &3&lPet"
+    slot: 10
+    skin-name: "Excer"
+    effects: ["speed:2", "strength:1", "fire_resistance:1"]
+    particle: SOUL_FIRE_FLAME
+    lore:
+      - "&7Effects: &fSpeed II, Strength I, Fire Res I"
+      - "&aClick to equip!"
+
+  saitama:
+    name: "&e&lSAITAMA &6&l(One-Punch Man)"
+    slot: 12
+    skin-name: "Saitama"
+    effects: ["strength:3", "haste:2", "resistance:1"]
+    particle: CRIT
+    lore:
+      - "&7Effects: &fStrength III, Haste II, Resistance I"
+      - "&aClick to equip!"
+
+  gojo:
+    name: "&f&lSATORU GOJO &9&l(Jujutsu Kaisen)"
+    slot: 14
+    skin-name: "SatoruGojo"
+    effects: ["strength:2", "speed:2"]
+    particle: END_ROD
+    lore:
+      - "&7Effects: &fStrength II, Speed II"
+      - "&aClick to equip!"
+
+  luffy:
+    name: "&c&lMONKEY D. LUFFY &6&l(One Piece)"
+    slot: 16
+    skin-name: "MonkeyDLuffy"
+    effects: ["strength:1", "regeneration:1", "speed:1"]
+    particle: FLAME
+    lore:
+      - "&7Effects: &fStrength I, Regeneration I, Speed I"
+      - "&aClick to equip!"
+
+messages:
+  prefix: "&8[&bPets&8] "
+  summoned: "&aYour &f%pet% &ais now following you!"
+  dismissed: "&7Your pet was dismissed."
+  no-permission: "&cOnly OPs can use this command."

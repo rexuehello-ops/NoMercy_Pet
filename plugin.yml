@@ -1,0 +1,8 @@
+name: ExcerPets
+version: 2.0.0
+main: com.excerpets.ExcerPets
+api-version: '1.21'
+commands:
+  pet:
+    description: Open your Pets GUI or give pets (OP only)
+    usage: /pet [gui|give <player> <pet>]
